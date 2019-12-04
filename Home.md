@@ -27,6 +27,22 @@ Welcome to the simplePHP wiki!
     `{ "id":2, "orderTime":"2019-12-03", "guest":"feng2", "tel":"12324123", "address":"wenzhou2", "totalPrice":1300 }`  
 `]`  
 
+提交订单
+
+url: index.php?s=index/submit
+method: POST
+params:
+    address 必须 string 订单地址
+    guest 必须 string 客户姓名
+    tel 必须 string  客户电话
+    totalNumber 必须 int 实发数量
+    totalArea 必须 float 面积合计
+    totalPrice 必须 float 金额总计
+    detail 必须 array 详情格式如下
+        [  { "itemId":"1", "itemName":"黄太201", "width":"1.2,2.1,3,4", "totalWidth":10.12, "totalLength":20.3, "area":"100.2", "itemPrice": "10.32", "price":"123.23", "slottedNumber": 1, "slottedLength": 2.3, "slottedPrice":2.2, "slottedTotalPrice": 23.3, "totalPrice": 234.43},
+           { "itemId":"2", "itemName":"黄太202", "width":"1.2,2.1,3.2,4", "totalWidth":10.12, "totalLength":20.3, "area":"100.2", "itemPrice": "10.32", "price":"123.23", "slottedNumber": 1, "slottedLength": 2.3, "slottedPrice":2.2, "slottedTotalPrice": 23.3, "totalPrice": 236.43} ]
+      
+
 
 
 
