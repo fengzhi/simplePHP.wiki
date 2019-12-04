@@ -9,7 +9,8 @@ Welcome to the simplePHP wiki!
 ` params:`    
 ` username 必须 string 用户名`  
 ` passwd 必须 string 用户密码`  
-` return:  {"errNo":0,"errMsg":"","result":"login success"}`  
+` return:`  
+` {"errNo":0,"errMsg":"","result":"login success"}`  
 
 获取列表
 
@@ -20,8 +21,8 @@ Welcome to the simplePHP wiki!
 `    endTime 可选 long 结束时间（默认一周）`  
 `    guest 可选 string 客户名 (默认为空）`  
 `    tel 可选 string 客户电话 (默认为空）`  
-`return: 
-    {"errNo":0,"errMsg":"","result": [`  
+`return:`  
+    `{"errNo":0,"errMsg":"","result": [`  
     `{ "id":1, "orderTime":"2019-12-04", "guest":"feng", "tel":"12324123", "address":"wenzhou", "totalPrice":1000 },`  
     `{ "id":2, "orderTime":"2019-12-03", "guest":"feng2", "tel":"12324123", "address":"wenzhou2", "totalPrice":1300 }`  
 `]`  
