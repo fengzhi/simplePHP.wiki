@@ -48,8 +48,6 @@ Welcome to the simplePHP wiki!
 `{ "errNo":0, "errMsg":"", "result":"提交成功" }`  
 `{ "errNo":-1, "errMsg":"金额总计为空", "result":"" }`  
     
-
-      
 订单详情
 
 `url: api/orderDetail`  
