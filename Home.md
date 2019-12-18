@@ -61,7 +61,7 @@ Welcome to the simplePHP wiki!
     `totalNumber 必须 int 实发数量`  
     `totalArea 必须 float 面积合计`  
     `totalPrice 必须 float 金额总计`  
-    `detail 必须 array 详情格式如下`  
+    `detail 必须 array 详情格式如下`   
         `[  { "itemId":"1", "itemName":"黄太201", "width":"1.2,2.1,3,4", "totalWidth":10.12, "totalLength":20.3, "area":"100.2", "itemPrice": "10.32", "price":"123.23", "slottedNumber": 1, "slottedLength": 2.3, "slottedPrice":2.2, "slottedTotalPrice": 23.3, "totalPrice": 234.43},`  
            `{ "itemId":"2", "itemName":"黄太202", "width":"1.2,2.1,3.2,4", "totalWidth":10.12, "totalLength":20.3, "area":"100.2", "itemPrice": "10.32", "price":"123.23", "slottedNumber": 1, "slottedLength": 2.3, "slottedPrice":2.2, "slottedTotalPrice": 23.3, "totalPrice": 236.43} ]`  
 `return:`  
