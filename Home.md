@@ -53,7 +53,7 @@ Welcome to the simplePHP wiki!
 `url: api/orderDetail`  
 `method: Get`  
 `params:`  
-    `id` 必须  int 订单id` 
+    `id  必须  int 订单id` 
 `return:` 
     `address`  
     `guest 必须 string 客户姓名`  
