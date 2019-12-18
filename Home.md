@@ -73,8 +73,8 @@ Welcome to the simplePHP wiki!
 `"totalArea":2.23,` 
 `"totalPrice":2.43,` 
 `"detail": [`  
-    `{ "itemId":"1", "itemName":"黄太201", "width":"1.2,2.1,3,4", "totalWidth":10.12, "totalLength":20.3, "area":"100.2", "itemPrice": "10.32", "price":"123.23", "slottedNumber": 1, "slottedLength": 2.3, "slottedPrice":2.2, "slottedTotalPrice": 23.3, "totalPrice": 234.43},`  
-     { "itemId":"1", "itemName":"黄太202", "width":"1.2,2.1,3,4", "totalWidth":10.12, "totalLength":20.3, "area":"100.2", "itemPrice": "10.32", "price":"123.23", "slottedNumber": 1, "slottedLength": 2.3, "slottedPrice":2.2, "slottedTotalPrice": 23.3, "totalPrice": 234.43},` 
+    `{ "itemId":"1", "itemName":"黄太201", "width":"1.2,2.1,3,4", "totalWidth":10.12, "totalLength":20.3, "area":"100.2", "itemPrice": "10.32", "price":"123.23", "slottedNumber": 1, "slottedLength": 2.3, "slottedPrice":2.2, "slottedTotalPrice": 23.3, "totalPrice": 234.43},` 
+     `{ "itemId":"1", "itemName":"黄太202", "width":"1.2,2.1,3,4", "totalWidth":10.12, "totalLength":20.3, "area":"100.2", "itemPrice": "10.32", "price":"123.23", "slottedNumber": 1, "slottedLength": 2.3, "slottedPrice":2.2, "slottedTotalPrice": 23.3, "totalPrice": 234.43},` 
 ]`  
 } }`   
     
